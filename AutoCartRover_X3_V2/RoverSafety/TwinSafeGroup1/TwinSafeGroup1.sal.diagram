@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<safetyApplicationLanguageDiagram Crc="109515070" dslVersion="1.5.0.0" Id="b4d44692-4e44-4e61-a2ea-25c6f1be7a20" absoluteBounds="0, 0, 15.5, 8.5" name="TwinSAFE">
+  <safetyApplicationMoniker name="/" />
+  <nestedChildShapes>
+    <networkSwimLane Id="b2c9ae07-89bc-47a0-b951-a69ef65bb7de" absoluteBounds="0, 0, 15.5, 7.25">
+      <networkMoniker name="//Network1" />
+      <nestedChildShapes>
+        <fBEstopShape Id="7d933c37-595d-40b9-b726-e2cacdcd58b7" absoluteBounds="4.625, 2.125, 3.35, 4.45">
+          <fBEstopMoniker name="//Network1/FBEstop1" />
+          <relativeChildShapes>
+            <inPortShape Id="0efd32d0-c6de-4376-8ea6-1156618f319e" absoluteBounds="4.545, 2.87, 0.15, 0.15">
+              <inPortMoniker name="//Network1/FBEstop1/Restart" />
+              <relativeChildShapes />
+            </inPortShape>
+            <inPortShape Id="041e1add-d63c-494c-afe7-9d38d41579bf" absoluteBounds="4.545, 3.4325, 0.15, 0.15">
+              <inPortMoniker name="//Network1/FBEstop1/EStopIn1" />
+              <relativeChildShapes />
+            </inPortShape>
+            <inPortShape Id="1bce88ac-a653-4378-86bf-36df875238a6" absoluteBounds="4.545, 3.6575, 0.15, 0.15">
+              <inPortMoniker name="//Network1/FBEstop1/EStopIn2" />
+              <relativeChildShapes />
+            </inPortShape>
+            <inPortShape Id="53f2ef36-7b42-42e5-9cb8-1525a0f3814d" absoluteBounds="4.545, 3.9725, 0.15, 0.15">
+              <inPortMoniker name="//Network1/FBEstop1/EStopIn3" />
+              <relativeChildShapes />
+            </inPortShape>
+            <inPortShape Id="ab790b33-441c-4b5b-903f-c743d87fa852" absoluteBounds="4.545, 4.1975, 0.15, 0.15">
+              <inPortMoniker name="//Network1/FBEstop1/EStopIn4" />
+              <relativeChildShapes />
+            </inPortShape>
+            <inPortShape Id="f9f572ca-0b20-44a2-9de9-56f2ca8eb14e" absoluteBounds="4.545, 4.5125, 0.15, 0.15">
+              <inPortMoniker name="//Network1/FBEstop1/EStopIn5" />
+              <relativeChildShapes />
+            </inPortShape>
+            <inPortShape Id="89286d8a-c919-4fe8-a5b0-23bf53c6a778" absoluteBounds="4.545, 4.7375000000000007, 0.15, 0.15">
+              <inPortMoniker name="//Network1/FBEstop1/EStopIn6" />
+              <relativeChildShapes />
+            </inPortShape>
+            <inPortShape Id="eab6c7a6-4b60-43ba-930b-bba8ecdda68c" absoluteBounds="4.545, 5.0525, 0.15, 0.15">
+              <inPortMoniker name="//Network1/FBEstop1/EStopIn7" />
+              <relativeChildShapes />
+            </inPortShape>
+            <inPortShape Id="77161f75-1714-4925-b39e-6c3247c7a363" absoluteBounds="4.545, 5.2775, 0.15, 0.15">
+              <inPortMoniker name="//Network1/FBEstop1/EStopIn8" />
+              <relativeChildShapes />
+            </inPortShape>
+            <inPortShape Id="cb885533-1e0c-4e42-8821-9fcbf0f5d88e" absoluteBounds="4.545, 5.8625000000000007, 0.15, 0.15">
+              <inPortMoniker name="//Network1/FBEstop1/EDM1" />
+              <relativeChildShapes />
+            </inPortShape>
+            <inPortShape Id="1883d475-c46d-4667-95c5-5bc81cce56e1" absoluteBounds="4.545, 6.0875, 0.15, 0.15">
+              <inPortMoniker name="//Network1/FBEstop1/EDM2" />
+              <relativeChildShapes />
+            </inPortShape>
+            <outPortShape Id="bf2780e7-0bed-4d4c-aa11-c351f57b4c4a" absoluteBounds="7.875, 3.41, 0.15, 0.15">
+              <outPortMoniker name="//Network1/FBEstop1/Error" />
+              <relativeChildShapes />
+            </outPortShape>
+            <outPortShape Id="ca9964f3-7ded-4be7-8cd6-d029f94c3f4a" absoluteBounds="7.875, 5.3000000000000007, 0.15, 0.15">
+              <outPortMoniker name="//Network1/FBEstop1/EStopOut" />
+              <relativeChildShapes />
+            </outPortShape>
+            <outPortShape Id="e035d3b8-e862-4946-8184-06fae1a4f3a6" absoluteBounds="7.875, 5.57, 0.15, 0.15">
+              <outPortMoniker name="//Network1/FBEstop1/EStopDelOut" />
+              <relativeChildShapes />
+            </outPortShape>
+            <paramPortShape Id="765445a4-a6a7-4535-93a6-481d06ed777a" absoluteBounds="6.195, 5.4, 0.7, 0.2">
+              <parameterPortMoniker name="//Network1/FBEstop1/Delay Time (ms)" />
+              <relativeChildShapes />
+            </paramPortShape>
+          </relativeChildShapes>
+        </fBEstopShape>
+      </nestedChildShapes>
+    </networkSwimLane>
+  </nestedChildShapes>
+</safetyApplicationLanguageDiagram>

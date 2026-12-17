@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <POU Name="MAIN" Id="{638b2622-1988-4c5f-ade2-bd1d7cba36da}" SpecialFunc="None">
+    <Declaration><![CDATA[PROGRAM MAIN
+VAR
+	
+	bResetIn AT %I* : BOOL;
+	
+	bStartup : BOOL := FALSE;
+	
+	bToSafety_ResetPressed AT %Q* : BOOL;
+	bToSafety_SafetyRun AT %Q* : BOOL := TRUE;
+	
+	bFromSafety_MotorSafetyOK AT %I* : BOOL;
+	
+	bOUTDriveAckErr AT %Q* : BOOL;
+	
+	axis_Motor1 : AXIS_REF;
+	axis_Motor2 : AXIS_REF;
+	
+	fbMotorSafetyOKTrig : R_TRIG;
+	
+	fbMC_Power : MC_Power;
+	fbMC_Drive : MC_MoveVelocity;
+END_VAR
+]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[IF bStartup = FALSE THEN
+	bToSafety_SafetyRun := TRUE;
+END_IF
+
+bToSafety_ResetPressed := bResetIn;
+
+fbMotorSafetyOKTrig(CLK:=bFromSafety_MotorSafetyOK, Q => bOUTDriveAckErr);
+]]></ST>
+    </Implementation>
+  </POU>
+</TcPlcObject>
